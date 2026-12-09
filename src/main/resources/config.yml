@@ -1,0 +1,22 @@
+# ロール照合に使用するDiscord Botのトークン
+discord-bot-token: "YOUR_BOT_TOKEN_HERE"
+
+# 判定対象のDiscordサーバー（ギルド）ID
+guild-id: "123456789012345678"
+
+# 所持必須とするロールID
+required-role-id: "987654321098765432"
+
+# 参加イベント発火からメッセージを送信するまでの遅延時間（tick単位: 20 ticks = 1秒、0で即時送信）
+notice-delay-ticks: 40
+
+# メッセージ設定（MiniMessage 形式対応）
+messages:
+  # ロール未所持時にマイクラ内のチャットに送信する文面（{player} でMCIDに置換）
+  minecraft-notice: "<yellow>[案内] Discordで指定のロールが付与されていません。ロール付与チャンネルから設定してください。"
+  # アカウント未連携プレイヤーへのマイクラ内案内（空欄で無効）
+  unlinked-notice: ""
+  # コマンド実行時のメッセージ
+  reload-success: "<green>[RoleCheckNotice] 設定ファイルを再読み込みしました。"
+  reload-failed: "<red>[RoleCheckNotice] Botトークンが無効なためDiscord接続に失敗しました。コンソールを確認してください。"
+  no-permission: "<red>このコマンドを実行する権限がありません。"
