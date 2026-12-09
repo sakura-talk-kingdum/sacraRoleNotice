@@ -1,4 +1,4 @@
-package com.example.rolechecknotice;
+package si.f5.sakura_tk.sacra;
 
 import github.scarsz.discordsrv.DiscordSRV;
 import github.scarsz.discordsrv.dependencies.jda.api.JDA;
@@ -25,7 +25,7 @@ import java.util.Locale;
 import java.util.function.Consumer;
 import java.util.stream.Stream;
 
-public final class RoleCheckNotice extends JavaPlugin implements Listener, TabExecutor {
+public final class RoleNotice extends JavaPlugin implements Listener, TabExecutor {
 
     private static final String PERMISSION = "rolecheck.admin";
     private static final String USAGE = "/rolecheck <reload|test <player>>";

@@ -1,6 +1,6 @@
 name: RoleCheckNotice
 version: '1.3'
-main: com.example.rolechecknotice.RoleCheckNotice
+main: si.f5.sakura_tk.sacra.RoleNotice
 api-version: '1.21'
 description: Discordロール未所持のプレイヤーへ参加時に案内を送る
 depend: [DiscordSRV]
